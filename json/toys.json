@@ -1,0 +1,86 @@
+[
+  {
+    "name": "מכונית מירוץ אדומה",
+    "info": "מכונית מירוץ מהירה עם גלגלים מסתובבים",
+    "category": "cars",
+    "img_url": "car.jpg",
+    "price": 45
+  },
+  {
+    "name": "ג'יפ שטח",
+    "info": "ג'יפ עמיד לשטח וחול",
+    "category": "cars",
+    "img_url": "jeep.jpg",
+    "price": 89
+  },
+  {
+    "name": "מכונית משטרה",
+    "info": "מכונית עם סירנה ואורות מהבהבים",
+    "category": "cars",
+    "img_url": "police_car.jpg",
+    "price": 67
+  },
+  {
+    "name": "משאית ענק",
+    "info": "משאית גדולה לשינוע חומרים",
+    "category": "cars",
+    "img_url": "truck.jpg",
+    "price": 120
+  },
+  {
+    "name": "בובת דובי חמוד",
+    "info": "דובי רך ונעים לחיבוק",
+    "category": "dolls",
+    "img_url": "teddy.jpg",
+    "price": 35
+  },
+  {
+    "name": "בובת נסיכה",
+    "info": "בובה עם שמלה יפה וכתר",
+    "category": "dolls",
+    "img_url": "princess.jpg",
+    "price": 55
+  },
+  {
+    "name": "בובת תינוק",
+    "info": "בובת תינוק עם בקבוק וחיתול",
+    "category": "dolls",
+    "img_url": "baby_doll.jpg",
+    "price": 42
+  },
+  {
+    "name": "בובת ברבי",
+    "info": "בובה אופנתית עם בגדים להחלפה",
+    "category": "dolls",
+    "img_url": "barbie.jpg",
+    "price": 78
+  },
+  {
+    "name": "קוביית רוביק",
+    "info": "משחק חשיבה קלאסי עם 6 צבעים",
+    "category": "games",
+    "img_url": "rubik.jpg",
+    "price": 25
+  },
+  {
+    "name": "דמקה עץ",
+    "info": "לוח דמקה מעץ עם כלי משחק",
+    "category": "games",
+    "img_url": "checkers.jpg",
+    "price": 40
+  },
+  {
+    "name": "פאזל 1000 חלקים",
+    "info": "פאזל נוף יפה לאיסוף משפחתי",
+    "category": "games",
+    "img_url": "puzzle.jpg",
+    "price": 60
+  },
+  {
+    "name": "מונופול",
+    "info": "משחק קופה קלאסי לכל המשפחה",
+    "category": "games",
+    "img_url": "monopoly.jpg",
+    "price": 95
+  }
+]

@@ -1,0 +1,17 @@
+{
+  "name": "toys_hw",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "start": "node app",
+    "seed": "node seed/seedToys"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.2.1",
+    "joi": "^18.2.1",
+    "mongoose": "^9.6.2"
+  }
+}
